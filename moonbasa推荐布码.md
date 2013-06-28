@@ -8,7 +8,7 @@
 		var mvl = document.createElement('script');
 		mvl.type = 'text/javascript';
 		mvl.async = true;
-		mvl.src = 'http://misc.360buyimg.com/lib/js/2012/mvl.js';
+		mvl.src = 'http://material.mediav.com/bjjs/mba_ka.js';
 		var s = document.getElementsByTagName('script')[0];
 		s.parentNode.insertBefore(mvl, s);
 	})();
