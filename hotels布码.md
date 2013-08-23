@@ -24,3 +24,16 @@
 	_mvq.push(['$logData']);
 	</script>
 
+订单完成页面
+
+	<script type="text/javascript">
+	var _mvq = _mvq || [];
+	_mvq.push(['$setAccount', 'm-xxx-0']);
+	_mvq.push(['$setGeneral', 'ordercreate']);
+	_mvq.push(['$logConversion']);
+	_mvq.push(['$addOrder',/*订单号*/ '', /*订单金额*/ '']);
+	_mvq.push(['$logData']);
+	</script>
+
+订单号如果没有，请传一个随机数(例如时间戳:new Date() - 0)，订单金额如果没有传空
+
