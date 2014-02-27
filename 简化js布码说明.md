@@ -20,3 +20,18 @@
 	<script src=”http://material.mediav.com/bjjs/m.js#&s=m-xxx-0&pt=ordercreate&u1=100023&u2=100.00”>
 	u1订单id
 	u2订单金额
+
+#####购物车重定向
+
+	<script src=”http://material.mediav.com/bjjs/m.js#s=m-xxx-0&pt=cartview&u1=29123”>
+	u1商品id
+
+#####推荐商品重定向
+
+	<script src=”http://material.mediav.com/bjjs/m.js#s=m-xxx-0&pt=recommend&u1=29123”>
+	u1商品id
+
+#####收藏重定向
+
+	<script src=”http://material.mediav.com/bjjs/m.js#s=m-xxx-0&pt=concern&u1=29123”>
+	u1商品id
