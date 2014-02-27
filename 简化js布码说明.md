@@ -1,0 +1,22 @@
+#####通用流量
+	<script src=”http://material.mediav.com/bjjs/m.js#s=m-xxx-0”></script>
+
+#####单品重定向
+
+	<script src=”http://material.mediav.com/bjjs/m.js#s=m-9-0&pt=goodsdetail&u1=29123&u2=手机&u3=....”>
+	u1商品id
+	u2商品名称
+	u3价格
+	u4商品图片url
+	u5商品分类名
+	u6商品品牌名
+	u7商品库存
+	u8网络价
+	u9收藏人数
+	u10下架时间
+
+#####订单回传
+
+	<script src=”http://material.mediav.com/bjjs/m.js#&pt=ordercreate&u1=100023&u2=100.00”>
+	u1订单id
+	u2订单金额
