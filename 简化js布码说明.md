@@ -17,7 +17,7 @@
 
 #####订单回传
 
-	<script type="text/javascript" src="http://material.mediav.com/bjjs/m.js#&s=m-xxx-0&pt=ordercreate&u1=100023&u2=100.00"></script>
+	<script type="text/javascript" src="http://material.mediav.com/bjjs/m.js#s=m-xxx-0&pt=ordercreate&u1=100023&u2=100.00"></script>
 	u1订单id
 	u2订单金额
 
