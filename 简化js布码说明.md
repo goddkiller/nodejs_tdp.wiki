@@ -21,6 +21,12 @@
 	u1订单id
 	u2订单金额
 
+#####注册回传
+
+	<script type="text/javascript" src="http://material.mediav.com/bjjs/m.js#s=m-xxx-0&pt=registered&u1=username&u2=userid"></script>
+	u1用户名(非必须，可以不传)
+	u2用户id(非必须，可以不传)
+
 #####购物车重定向
 
 	<script type="text/javascript" src="http://material.mediav.com/bjjs/m.js#s=m-xxx-0&pt=cartview&u1=29123"></script>
