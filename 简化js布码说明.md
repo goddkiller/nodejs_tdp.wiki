@@ -20,6 +20,7 @@
 	<script type="text/javascript" src="http://material.mediav.com/bjjs/m.js#s=m-xxx-0&pt=ordercreate&u1=100023&u2=100.00"></script>
 	u1订单id
 	u2订单金额
+	u3商品id(多个id用逗号分割)
 
 #####注册回传
 
